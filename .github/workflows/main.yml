@@ -9,7 +9,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-     - name: "printing path"
-       run: pwd
-     - name: "printing name"
-       run: echo ali elghazawy        
+     - name: "files before"
+       run: ls    
+     - uses: actions/checkout@v3
+     - name: "files after"
+       run: ls        
